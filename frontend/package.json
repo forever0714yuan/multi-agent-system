@@ -1,0 +1,7 @@
+{
+  "name": "multi-agent-dashboard",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "echo Frontend placeholder"
+  }
+}
